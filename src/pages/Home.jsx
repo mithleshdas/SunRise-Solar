@@ -32,15 +32,22 @@ const WhatsAppIcon = ({ size = 20 }) => (
 /* ================= HERO SECTION ================= */
 const Hero = () => (
   <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
-    {/* Background Image with Overlay */}
-    <div className="absolute inset-0 z-0">
-      <div 
+    {/* Background image */}
+    <div className="absolute inset-0" style={{ zIndex: 0 }}>
+      <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage: `url('https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1920&q=80')`,
         }}
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/90 to-navy-900/60" />
+    </div>
+
+    {/* Dark overlay: mobile gets full overlay, desktop gets curved mask */}
+    <div className="absolute inset-0 bg-navy-900/85 lg:hidden" style={{ zIndex: 1 }} />
+    <div className="absolute inset-0 hidden lg:block" style={{ zIndex: 1 }}>
+      <svg className="h-full w-full" viewBox="0 0 1440 900" preserveAspectRatio="none">
+        <path d="M0,0 H900 C750,200 800,700 900,900 H0 Z" fill="#0B1120" fillOpacity="0.97" />
+      </svg>
     </div>
 
     <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
