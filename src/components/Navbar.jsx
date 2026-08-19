@@ -59,14 +59,27 @@ const Navbar = () => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 sm:h-20">
-          {/* Logo */}
-          <Link to="/" className="min-w-0 flex-shrink">
+        {/* Mobile header: logo + menu only */}
+        <div className="lg:hidden flex items-center justify-between h-16">
+          <Link to="/" className="min-w-0">
+            <Logo className="h-12" />
+          </Link>
+          <button
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            className="text-white p-2 flex-shrink-0"
+            aria-label="Toggle menu"
+          >
+            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
+
+        {/* Desktop header */}
+        <div className="hidden lg:flex items-center justify-between h-24">
+          <Link to="/">
             <Logo />
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-0.5">
+          <div className="flex items-center gap-0.5">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
@@ -82,8 +95,7 @@ const Navbar = () => {
             ))}
           </div>
 
-          {/* Desktop CTA */}
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="flex items-center gap-3">
             <a
               href="tel:+917880060606"
               className="flex items-center gap-2 border border-solar-orange rounded-full px-4 py-2 text-white hover:text-solar-orange transition-colors"
@@ -101,19 +113,10 @@ const Navbar = () => {
               <WhatsAppIcon size={22} />
             </a>
           </div>
-
-          {/* Mobile Menu Button */}
-          <button
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden text-white p-2 flex-shrink-0"
-            aria-label="Toggle menu"
-          >
-            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
         </div>
       </div>
 
-      {/* Mobile Menu */}
+      {/* Mobile menu: links + phone/WhatsApp under navigation */}
       {isMobileMenuOpen && (
         <div className="lg:hidden bg-navy-900/98 backdrop-blur-lg border-t border-navy-700 max-h-[calc(100vh-4rem)] overflow-y-auto">
           <div className="px-4 py-4 space-y-2">
@@ -133,7 +136,7 @@ const Navbar = () => {
             <div className="pt-4 border-t border-navy-700 space-y-3">
               <a
                 href="tel:+917880060606"
-                className="flex items-center gap-2 border border-solar-orange rounded-full px-4 py-2 text-white w-full justify-center"
+                className="flex items-center justify-center gap-2 border border-solar-orange rounded-full px-4 py-2.5 text-white w-full"
               >
                 <Phone size={16} className="text-solar-orange" />
                 <span className="font-semibold text-sm">+91 78800 60606</span>
@@ -142,10 +145,10 @@ const Navbar = () => {
                 href="https://wa.me/917880060606"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 bg-green-600 text-white px-4 py-3 rounded-lg font-medium w-full"
+                className="flex items-center justify-center gap-2 bg-green-600 text-white px-4 py-2.5 rounded-full font-medium w-full"
               >
                 <WhatsAppIcon size={18} />
-                WhatsApp Us
+                WhatsApp
               </a>
             </div>
           </div>

@@ -30,40 +30,73 @@ const Footer = () => {
 
   return (
     <footer className="bg-navy-900 border-t border-navy-700">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {/* Brand Column */}
-          <div className="lg:col-span-1">
-            <Logo showTagline={false} />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        {/* Mobile: 2-row layout */}
+        <div className="lg:hidden space-y-6">
+          <div className="flex flex-col items-center text-center gap-3">
+            <Logo className="h-14 sm:h-16" />
+            <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
+              Delivering high-quality rooftop solar solutions for homes and businesses in Raipur and beyond.
+            </p>
+          </div>
+          <div className="flex items-center justify-center gap-2">
+            <a
+              href="tel:+917880060606"
+              className="flex flex-1 items-center justify-center gap-2 border border-solar-orange rounded-full px-3 py-2 text-white max-w-xs"
+            >
+              <Phone size={14} className="text-solar-orange flex-shrink-0" />
+              <span className="font-semibold text-xs whitespace-nowrap">+91 78800 60606</span>
+            </a>
+            <a
+              href="https://wa.me/917880060606"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center bg-green-600 text-white w-9 h-9 rounded-full flex-shrink-0"
+              title="WhatsApp"
+            >
+              <WhatsAppIcon size={18} />
+            </a>
+          </div>
+          <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-center">
+            {quickLinks.map((link) => (
+              <Link
+                key={link.name}
+                to={link.path}
+                className="text-gray-400 hover:text-solar-orange text-sm py-1 transition-colors"
+              >
+                {link.name}
+              </Link>
+            ))}
+          </div>
+          <div className="flex items-center justify-center gap-4">
+            <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors"><Facebook size={20} /></a>
+            <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors"><Instagram size={20} /></a>
+            <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors"><Linkedin size={20} /></a>
+            <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors"><Youtube size={20} /></a>
+          </div>
+        </div>
+
+        {/* Desktop layout */}
+        <div className="hidden lg:grid grid-cols-4 gap-8">
+          <div>
+            <Logo />
             <p className="mt-4 text-gray-400 text-sm leading-relaxed">
               Delivering high-quality rooftop solar solutions for homes and businesses in Raipur and beyond.
             </p>
             <div className="flex items-center gap-4 mt-6">
-              <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors">
-                <Facebook size={20} />
-              </a>
-              <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors">
-                <Instagram size={20} />
-              </a>
-              <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors">
-                <Linkedin size={20} />
-              </a>
-              <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors">
-                <Youtube size={20} />
-              </a>
+              <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors"><Facebook size={20} /></a>
+              <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors"><Instagram size={20} /></a>
+              <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors"><Linkedin size={20} /></a>
+              <a href="#" className="text-gray-400 hover:text-solar-orange transition-colors"><Youtube size={20} /></a>
             </div>
           </div>
 
-          {/* Quick Links */}
           <div>
             <h3 className="text-white font-semibold mb-4">Quick Links</h3>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.name}>
-                  <Link
-                    to={link.path}
-                    className="text-gray-400 hover:text-solar-orange text-sm transition-colors"
-                  >
+                  <Link to={link.path} className="text-gray-400 hover:text-solar-orange text-sm transition-colors">
                     {link.name}
                   </Link>
                 </li>
@@ -71,16 +104,12 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Services */}
           <div>
             <h3 className="text-white font-semibold mb-4">Our Services</h3>
             <ul className="space-y-2">
               {services.map((service) => (
                 <li key={service}>
-                  <Link
-                    to="/services"
-                    className="text-gray-400 hover:text-solar-orange text-sm transition-colors"
-                  >
+                  <Link to="/services" className="text-gray-400 hover:text-solar-orange text-sm transition-colors">
                     {service}
                   </Link>
                 </li>
@@ -88,24 +117,17 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact */}
           <div>
             <h3 className="text-white font-semibold mb-4">Contact Us</h3>
             <ul className="space-y-3">
               <li>
-                <a
-                  href="tel:+917880060606"
-                  className="flex items-center gap-3 text-gray-400 hover:text-solar-orange text-sm transition-colors"
-                >
+                <a href="tel:+917880060606" className="flex items-center gap-3 text-gray-400 hover:text-solar-orange text-sm transition-colors">
                   <Phone size={16} className="text-solar-orange flex-shrink-0" />
                   +91 78800 60606
                 </a>
               </li>
               <li>
-                <a
-                  href="mailto:info@sunrisesolar.in"
-                  className="flex items-center gap-3 text-gray-400 hover:text-solar-orange text-sm transition-colors"
-                >
+                <a href="mailto:info@sunrisesolar.in" className="flex items-center gap-3 text-gray-400 hover:text-solar-orange text-sm transition-colors">
                   <Mail size={16} className="text-solar-orange flex-shrink-0" />
                   info@sunrisesolar.in
                 </a>
@@ -117,12 +139,7 @@ const Footer = () => {
                 </div>
               </li>
               <li>
-                <a
-                  href="https://wa.me/917880060606"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-gray-400 hover:text-green-500 text-sm transition-colors"
-                >
+                <a href="https://wa.me/917880060606" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-gray-400 hover:text-green-500 text-sm transition-colors">
                   <WhatsAppIcon size={16} />
                   WhatsApp Us
                 </a>
@@ -131,18 +148,11 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="mt-10 sm:mt-12 pt-6 sm:pt-8 border-t border-navy-700 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
-          <p className="text-gray-500 text-sm">
-            &copy; 2025 SunRise Solar. All Rights Reserved.
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
-            <Link to="/privacy" className="text-gray-500 hover:text-gray-300 text-sm transition-colors">
-              Privacy Policy
-            </Link>
-            <Link to="/terms" className="text-gray-500 hover:text-gray-300 text-sm transition-colors">
-              Terms & Conditions
-            </Link>
+        <div className="mt-8 sm:mt-12 pt-6 border-t border-navy-700 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+          <p className="text-gray-500 text-sm">&copy; 2025 SunRise Solar. All Rights Reserved.</p>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <Link to="/privacy" className="text-gray-500 hover:text-gray-300 text-sm transition-colors">Privacy Policy</Link>
+            <Link to="/terms" className="text-gray-500 hover:text-gray-300 text-sm transition-colors">Terms & Conditions</Link>
           </div>
         </div>
       </div>

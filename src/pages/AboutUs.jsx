@@ -33,7 +33,7 @@ const AboutUs = () => {
   ];
 
   return (
-    <div className="pt-16 sm:pt-20">
+    <div className="pt-20 sm:pt-24">
       {/* Hero */}
       <section className="page-hero bg-navy-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

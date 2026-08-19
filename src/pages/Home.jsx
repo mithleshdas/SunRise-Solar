@@ -31,7 +31,7 @@ const WhatsAppIcon = ({ size = 20 }) => (
 
 /* ================= HERO SECTION ================= */
 const Hero = () => (
-  <section className="relative min-h-[100svh] flex items-center pt-16 sm:pt-20 overflow-hidden">
+  <section className="relative min-h-[100svh] flex items-center pt-20 sm:pt-24 overflow-hidden">
     {/* Background Image with Overlay */}
     <div className="absolute inset-0 z-0">
       <div 
@@ -49,33 +49,36 @@ const Hero = () => (
           Clean Energy. Smarter Future.
         </p>
         <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6">
-          <span className="block">Rooftop Solar Installation in Raipur —</span>
+          <span className="block">Rooftop Solar Installation in Raipur</span>
           <span className="block text-solar-orange">Free Site Survey</span>
         </h1>
         <p className="text-gray-300 text-base sm:text-lg mb-6 sm:mb-8 leading-relaxed">
           Expert EPC solutions for homes and businesses. Save more on electricity bills and contribute to a greener tomorrow.
         </p>
-        <div className="flex flex-wrap items-center gap-3 sm:gap-4 justify-start">
-          <Link to="/contact" className="btn-primary">
+        {/* Mobile: quote on row 1, phone+whatsapp on row 2 | Desktop: all 3 aligned in one row */}
+        <div className="flex flex-col gap-2 md:flex-row md:items-center md:gap-3 w-full max-w-full">
+          <Link to="/contact" className="btn-primary h-10 w-full md:w-auto justify-center shrink-0 !py-0">
             <FileText size={18} />
             Get a Quote
           </Link>
-          <a
-            href="tel:+917880060606"
-            className="flex items-center gap-2 border border-solar-orange rounded-full px-3 sm:px-4 py-2 text-white hover:text-solar-orange transition-colors"
-          >
-            <Phone size={16} className="text-solar-orange flex-shrink-0" />
-            <span className="font-semibold text-xs sm:text-sm whitespace-nowrap">+91 78800 60606</span>
-          </a>
-          <a
-            href="https://wa.me/917880060606"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center justify-center w-10 h-10 rounded-full bg-green-600 hover:bg-green-700 text-white transition-colors flex-shrink-0"
-            title="WhatsApp"
-          >
-            <WhatsAppIcon size={20} />
-          </a>
+          <div className="flex items-center gap-2 w-full md:contents">
+            <a
+              href="tel:+917880060606"
+              className="inline-flex items-center justify-center gap-2 h-10 flex-1 md:flex-initial border border-solar-orange rounded-full px-3 md:px-4 text-white hover:text-solar-orange transition-colors min-w-0"
+            >
+              <Phone size={16} className="text-solar-orange shrink-0" />
+              <span className="font-semibold text-xs md:text-sm whitespace-nowrap">+91 78800 60606</span>
+            </a>
+            <a
+              href="https://wa.me/917880060606"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center h-10 w-10 shrink-0 rounded-full bg-green-600 hover:bg-green-700 text-white transition-colors"
+              title="WhatsApp"
+            >
+              <WhatsAppIcon size={20} />
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -359,9 +362,9 @@ const CTASection = () => (
   <section className="page-section bg-navy-800">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="card-glass bg-gradient-to-r from-navy-700 to-navy-800 border-solar-orange/20">
-        <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 sm:gap-8">
-          <div className="flex items-start gap-3 sm:gap-4 w-full">
-            <div className="p-2.5 sm:p-3 bg-solar-orange/10 rounded-xl text-solar-orange flex-shrink-0">
+        <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-6 sm:gap-8">
+          <div className="flex items-start gap-3 sm:gap-4 flex-1 min-w-0">
+            <div className="p-2.5 sm:p-3 bg-solar-orange/10 rounded-xl text-solar-orange shrink-0">
               <Phone size={28} className="sm:w-8 sm:h-8" />
             </div>
             <div className="min-w-0">
@@ -373,28 +376,10 @@ const CTASection = () => (
               </p>
             </div>
           </div>
-          <div className="flex flex-wrap items-center gap-3 sm:gap-4 w-full lg:w-auto">
-            <Link to="/contact" className="btn-primary w-full sm:w-auto">
-              <CalendarCheck size={20} />
-              Book Free Survey
-            </Link>
-            <a
-              href="tel:+917880060606"
-              className="flex items-center gap-2 border border-solar-orange rounded-full px-3 sm:px-4 py-2 text-white hover:text-solar-orange transition-colors"
-            >
-              <Phone size={16} className="text-solar-orange flex-shrink-0" />
-              <span className="font-semibold text-xs sm:text-sm whitespace-nowrap">+91 78800 60606</span>
-            </a>
-            <a
-              href="https://wa.me/917880060606"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center w-10 h-10 rounded-full bg-green-600 hover:bg-green-700 text-white transition-colors flex-shrink-0"
-              title="WhatsApp"
-            >
-              <WhatsAppIcon size={20} />
-            </a>
-          </div>
+          <Link to="/contact" className="btn-primary h-10 w-full lg:w-auto shrink-0 justify-center !py-0 whitespace-nowrap">
+            <CalendarCheck size={18} />
+            Book Free Survey
+          </Link>
         </div>
       </div>
     </div>
