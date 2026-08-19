@@ -44,15 +44,15 @@ const Hero = () => (
     </div>
 
     <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-      <div className="max-w-xl">
+      <div className="max-w-3xl mr-auto">
         <p className="text-solar-orange font-semibold tracking-widest uppercase text-sm mb-4">
           Clean Energy. Smarter Future.
         </p>
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
-          Rooftop Solar Installation in Raipur &{'  '}
+          Rooftop Solar Installation in Raipur —{' '}
           <span className="text-solar-orange">Free Site Survey</span>
         </h1>
-        <p className="text-gray-300 text-lg mb-8 leading-relaxed">
+        <p className="text-gray-300 text-lg mb-8 leading-relaxed max-w-2xl">
           Expert EPC solutions for homes and businesses. Save more on electricity bills and contribute to a greener tomorrow.
         </p>
         <div className="flex flex-wrap items-center gap-4">
