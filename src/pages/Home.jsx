@@ -43,19 +43,19 @@ const Hero = () => (
       <div className="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/90 to-navy-900/60" />
     </div>
 
-    <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-      <div className="max-w-3xl mr-auto">
+    <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div className="w-full lg:w-1/2 text-left">
         <p className="text-solar-orange font-semibold tracking-widest uppercase text-sm mb-4">
           Clean Energy. Smarter Future.
         </p>
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
-          Rooftop Solar Installation in Raipur —{' '}
-          <span className="text-solar-orange">Free Site Survey</span>
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
+          <span className="block md:whitespace-nowrap">Rooftop Solar Installation in Raipur —</span>
+          <span className="block text-solar-orange md:whitespace-nowrap">Free Site Survey</span>
         </h1>
-        <p className="text-gray-300 text-lg mb-8 leading-relaxed max-w-2xl">
+        <p className="text-gray-300 text-lg mb-8 leading-relaxed">
           Expert EPC solutions for homes and businesses. Save more on electricity bills and contribute to a greener tomorrow.
         </p>
-        <div className="flex flex-wrap items-center gap-4">
+        <div className="flex flex-wrap items-center gap-4 justify-start">
           <Link to="/contact" className="btn-primary">
             <FileText size={20} />
             Get a Quote
