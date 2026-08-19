@@ -31,7 +31,7 @@ const WhatsAppIcon = ({ size = 20 }) => (
 
 /* ================= HERO SECTION ================= */
 const Hero = () => (
-  <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+  <section className="relative min-h-[100svh] flex items-center pt-16 sm:pt-20 overflow-hidden">
     {/* Background Image with Overlay */}
     <div className="absolute inset-0 z-0">
       <div 
@@ -43,35 +43,35 @@ const Hero = () => (
       <div className="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/90 to-navy-900/60" />
     </div>
 
-    <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 md:py-20">
       <div className="w-full lg:w-1/2 text-left">
-        <p className="text-solar-orange font-semibold tracking-widest uppercase text-sm mb-4">
+        <p className="text-solar-orange font-semibold tracking-widest uppercase text-xs sm:text-sm mb-3 sm:mb-4">
           Clean Energy. Smarter Future.
         </p>
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
-          <span className="block md:whitespace-nowrap">Rooftop Solar Installation in Raipur —</span>
-          <span className="block text-solar-orange md:whitespace-nowrap">Free Site Survey</span>
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6">
+          <span className="block">Rooftop Solar Installation in Raipur —</span>
+          <span className="block text-solar-orange">Free Site Survey</span>
         </h1>
-        <p className="text-gray-300 text-lg mb-8 leading-relaxed">
+        <p className="text-gray-300 text-base sm:text-lg mb-6 sm:mb-8 leading-relaxed">
           Expert EPC solutions for homes and businesses. Save more on electricity bills and contribute to a greener tomorrow.
         </p>
-        <div className="flex flex-wrap items-center gap-4 justify-start">
+        <div className="flex flex-wrap items-center gap-3 sm:gap-4 justify-start">
           <Link to="/contact" className="btn-primary">
-            <FileText size={20} />
+            <FileText size={18} />
             Get a Quote
           </Link>
           <a
             href="tel:+917880060606"
-            className="flex items-center gap-2 border border-solar-orange rounded-full px-4 py-2 text-white hover:text-solar-orange transition-colors"
+            className="flex items-center gap-2 border border-solar-orange rounded-full px-3 sm:px-4 py-2 text-white hover:text-solar-orange transition-colors"
           >
-            <Phone size={16} className="text-solar-orange" />
-            <span className="font-semibold text-sm">+91 78800 60606</span>
+            <Phone size={16} className="text-solar-orange flex-shrink-0" />
+            <span className="font-semibold text-xs sm:text-sm whitespace-nowrap">+91 78800 60606</span>
           </a>
           <a
             href="https://wa.me/917880060606"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center w-10 h-10 rounded-full bg-green-600 hover:bg-green-700 text-white transition-colors"
+            className="flex items-center justify-center w-10 h-10 rounded-full bg-green-600 hover:bg-green-700 text-white transition-colors flex-shrink-0"
             title="WhatsApp"
           >
             <WhatsAppIcon size={20} />
@@ -108,13 +108,13 @@ const services = [
 ];
 
 const ServicesSection = () => (
-  <section className="py-20 bg-navy-900">
+  <section className="page-section bg-navy-900">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-16">
+      <div className="text-center mb-10 sm:mb-16">
         <p className="section-title">Our Services</p>
         <h2 className="section-heading">End-to-End Solar Solutions</h2>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
         {services.map((service, index) => (
           <div
             key={index}
@@ -181,9 +181,9 @@ const processSteps = [
 ];
 
 const ProcessSection = () => (
-  <section className="py-20 bg-navy-800">
+  <section className="page-section bg-navy-800">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-16">
+      <div className="text-center mb-10 sm:mb-16">
         <p className="section-title">Our Installation Process</p>
         <h2 className="section-heading">Simple. Transparent. Hassle-Free.</h2>
       </div>
@@ -241,13 +241,13 @@ const benefits = [
 ];
 
 const BenefitsSection = () => (
-  <section className="py-20 bg-navy-900">
+  <section className="page-section bg-navy-900">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-16">
+      <div className="text-center mb-10 sm:mb-16">
         <p className="section-title">Why Go Solar?</p>
         <h2 className="section-heading">Benefits. That Power Your Future</h2>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-6">
         {benefits.map((benefit, index) => (
           <div
             key={index}
@@ -277,20 +277,20 @@ const stats = [
 ];
 
 const StatsSection = () => (
-  <section className="py-20 bg-navy-800">
+  <section className="page-section bg-navy-800">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-16">
+      <div className="text-center mb-10 sm:mb-16">
         <p className="section-title">Our Impact</p>
         <h2 className="section-heading">Building a Sustainable Tomorrow</h2>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
         {stats.map((stat, index) => (
           <div key={index} className="card-glass text-center">
             <div className="flex justify-center mb-3 text-solar-orange">
               {stat.icon}
             </div>
-            <div className="text-3xl font-bold text-white mb-1">{stat.value}</div>
-            <div className="text-gray-400 text-sm">{stat.label}</div>
+            <div className="text-2xl sm:text-3xl font-bold text-white mb-1">{stat.value}</div>
+            <div className="text-gray-400 text-xs sm:text-sm">{stat.label}</div>
           </div>
         ))}
       </div>
@@ -321,13 +321,13 @@ const testimonials = [
 ];
 
 const TestimonialsSection = () => (
-  <section className="py-20 bg-navy-900">
+  <section className="page-section bg-navy-900">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-16">
+      <div className="text-center mb-10 sm:mb-16">
         <p className="section-title">What Our Clients Say</p>
         <h2 className="section-heading">Trusted by Homes & Businesses</h2>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
         {testimonials.map((testimonial, index) => (
           <div key={index} className="card-glass relative">
             <div className="text-solar-orange text-4xl font-serif mb-4">"</div>
@@ -356,40 +356,40 @@ const TestimonialsSection = () => (
 
 /* ================= CTA SECTION ================= */
 const CTASection = () => (
-  <section className="py-20 bg-navy-800">
+  <section className="page-section bg-navy-800">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="card-glass bg-gradient-to-r from-navy-700 to-navy-800 border-solar-orange/20">
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
-          <div className="flex items-start gap-4">
-            <div className="p-3 bg-solar-orange/10 rounded-xl text-solar-orange flex-shrink-0">
-              <Phone size={32} />
+        <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 sm:gap-8">
+          <div className="flex items-start gap-3 sm:gap-4 w-full">
+            <div className="p-2.5 sm:p-3 bg-solar-orange/10 rounded-xl text-solar-orange flex-shrink-0">
+              <Phone size={28} className="sm:w-8 sm:h-8" />
             </div>
-            <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-white mb-2">
+            <div className="min-w-0">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-2">
                 Ready to Go Solar?
               </h2>
-              <p className="text-gray-400">
+              <p className="text-gray-400 text-sm sm:text-base">
                 Get your free site survey today and take the first step towards a brighter, greener future.
               </p>
             </div>
           </div>
-          <div className="flex items-center gap-4 flex-shrink-0">
-            <Link to="/contact" className="btn-primary">
+          <div className="flex flex-wrap items-center gap-3 sm:gap-4 w-full lg:w-auto">
+            <Link to="/contact" className="btn-primary w-full sm:w-auto">
               <CalendarCheck size={20} />
               Book Free Survey
             </Link>
             <a
               href="tel:+917880060606"
-              className="flex items-center gap-2 border border-solar-orange rounded-full px-4 py-2 text-white hover:text-solar-orange transition-colors"
+              className="flex items-center gap-2 border border-solar-orange rounded-full px-3 sm:px-4 py-2 text-white hover:text-solar-orange transition-colors"
             >
-              <Phone size={16} className="text-solar-orange" />
-              <span className="font-semibold text-sm">+91 78800 60606</span>
+              <Phone size={16} className="text-solar-orange flex-shrink-0" />
+              <span className="font-semibold text-xs sm:text-sm whitespace-nowrap">+91 78800 60606</span>
             </a>
             <a
               href="https://wa.me/917880060606"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center w-10 h-10 rounded-full bg-green-600 hover:bg-green-700 text-white transition-colors"
+              className="flex items-center justify-center w-10 h-10 rounded-full bg-green-600 hover:bg-green-700 text-white transition-colors flex-shrink-0"
               title="WhatsApp"
             >
               <WhatsAppIcon size={20} />

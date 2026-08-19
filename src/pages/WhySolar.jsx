@@ -28,27 +28,27 @@ const WhySolar = () => {
   ];
 
   return (
-    <div className="pt-20">
-      <section className="py-20 bg-navy-800">
+    <div className="pt-16 sm:pt-20">
+      <section className="page-hero bg-navy-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="section-title">Why Solar?</p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 sm:mb-6">
             The Smartest Investment for <span className="text-solar-orange">Your Future</span>
           </h1>
-          <p className="text-gray-400 max-w-3xl mx-auto text-lg">
+          <p className="text-gray-400 max-w-3xl mx-auto text-base sm:text-lg">
             Solar energy isn't just good for the planet—it's one of the best financial decisions you can make today.
             Discover why thousands of homes and businesses in Raipur are going solar.
           </p>
         </div>
       </section>
 
-      <section className="py-20 bg-navy-900">
+      <section className="page-section bg-navy-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10 sm:mb-16">
             <p className="section-title">Key Benefits</p>
             <h2 className="section-heading">Why Make the Switch?</h2>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {benefits.map((b, i) => (
               <div key={i} className="card-glass text-center hover:border-solar-orange/50 transition-all">
                 <div className="flex justify-center mb-4"><div className="p-3 bg-solar-orange/10 rounded-xl text-solar-orange">{b.icon}</div></div>
@@ -60,26 +60,26 @@ const WhySolar = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-navy-800">
+      <section className="page-section bg-navy-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
             <div>
               <p className="section-title">Government Support</p>
               <h2 className="section-heading">Subsidies & Incentives Available</h2>
-              <p className="text-gray-400 mb-8">The Indian government offers attractive subsidies to promote solar adoption. We handle all the paperwork for you.</p>
-              <div className="space-y-4">
+              <p className="text-gray-400 mb-6 sm:mb-8 text-sm sm:text-base">The Indian government offers attractive subsidies to promote solar adoption. We handle all the paperwork for you.</p>
+              <div className="space-y-3 sm:space-y-4">
                 {subsidies.map((s, i) => (
-                  <div key={i} className="flex items-center justify-between card-glass">
-                    <span className="text-white font-medium">{s.category}</span>
+                  <div key={i} className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 card-glass">
+                    <span className="text-white font-medium text-sm sm:text-base">{s.category}</span>
                     <span className="text-solar-orange font-bold text-sm">{s.subsidy}</span>
                   </div>
                 ))}
               </div>
             </div>
             <div className="relative">
-              <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" alt="Solar panels" className="rounded-2xl shadow-2xl" />
-              <div className="absolute -bottom-6 -right-6 bg-solar-orange text-navy-900 p-6 rounded-xl font-bold text-center">
-                <div className="text-3xl">40%</div>
+              <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" alt="Solar panels" className="rounded-2xl shadow-2xl w-full" />
+              <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 bg-solar-orange text-navy-900 p-4 sm:p-6 rounded-xl font-bold text-center">
+                <div className="text-2xl sm:text-3xl">40%</div>
                 <div className="text-sm">Max Subsidy</div>
               </div>
             </div>
@@ -87,19 +87,19 @@ const WhySolar = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-navy-900">
+      <section className="page-section bg-navy-900">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10 sm:mb-16">
             <p className="section-title">FAQ</p>
             <h2 className="section-heading">Common Questions Answered</h2>
           </div>
-          <div className="space-y-4">
+          <div className="space-y-3 sm:space-y-4">
             {faqs.map((faq, i) => (
               <div key={i} className="card-glass">
-                <div className="flex items-start gap-4">
-                  <HelpCircle size={24} className="text-solar-orange flex-shrink-0 mt-0.5" />
-                  <div>
-                    <h3 className="text-white font-semibold mb-2">{faq.q}</h3>
+                <div className="flex items-start gap-3 sm:gap-4">
+                  <HelpCircle size={22} className="text-solar-orange flex-shrink-0 mt-0.5" />
+                  <div className="min-w-0">
+                    <h3 className="text-white font-semibold mb-2 text-sm sm:text-base">{faq.q}</h3>
                     <p className="text-gray-400 text-sm leading-relaxed">{faq.a}</p>
                   </div>
                 </div>
@@ -109,12 +109,12 @@ const WhySolar = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-navy-800">
+      <section className="page-section bg-navy-800">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Shield size={48} className="text-solar-orange mx-auto mb-4" />
-          <h2 className="text-3xl font-bold text-white mb-4">Ready to Start Saving?</h2>
-          <p className="text-gray-400 mb-8">Get your free site survey and personalized solar proposal today.</p>
-          <Link to="/contact" className="btn-primary text-lg px-8 py-4">Book Free Survey</Link>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">Ready to Start Saving?</h2>
+          <p className="text-gray-400 mb-6 sm:mb-8 text-sm sm:text-base">Get your free site survey and personalized solar proposal today.</p>
+          <Link to="/contact" className="btn-primary text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4">Book Free Survey</Link>
         </div>
       </section>
     </div>

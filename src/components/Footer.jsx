@@ -30,8 +30,8 @@ const Footer = () => {
 
   return (
     <footer className="bg-navy-900 border-t border-navy-700">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand Column */}
           <div className="lg:col-span-1">
             <Logo showTagline={false} />
@@ -132,11 +132,11 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-navy-700 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="mt-10 sm:mt-12 pt-6 sm:pt-8 border-t border-navy-700 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <p className="text-gray-500 text-sm">
             &copy; 2025 SunRise Solar. All Rights Reserved.
           </p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             <Link to="/privacy" className="text-gray-500 hover:text-gray-300 text-sm transition-colors">
               Privacy Policy
             </Link>

@@ -18,33 +18,33 @@ const ContactUs = () => {
   };
 
   return (
-    <div className="pt-20">
-      <section className="py-20 bg-navy-800">
+    <div className="pt-16 sm:pt-20">
+      <section className="page-hero bg-navy-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="section-title">Contact Us</p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 sm:mb-6">
             Let's Start Your <span className="text-solar-orange">Solar Journey</span>
           </h1>
-          <p className="text-gray-400 max-w-3xl mx-auto text-lg">
+          <p className="text-gray-400 max-w-3xl mx-auto text-base sm:text-lg">
             Have questions? Need a quote? Want to book a free site survey? Reach out to us and our team will get back to you within 24 hours.
           </p>
         </div>
       </section>
 
-      <section className="py-20 bg-navy-900">
+      <section className="page-section bg-navy-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
             {/* Contact Info */}
-            <div className="lg:col-span-1 space-y-6">
+            <div className="lg:col-span-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4 sm:gap-6">
               <div className="card-glass">
                 <Phone size={24} className="text-solar-orange mb-3" />
                 <h3 className="text-white font-semibold mb-1">Call Us</h3>
-                <a href="tel:+917880060606" className="text-gray-400 hover:text-solar-orange transition-colors">+91 78800 60606</a>
+                <a href="tel:+917880060606" className="text-gray-400 hover:text-solar-orange transition-colors text-sm sm:text-base break-all">+91 78800 60606</a>
               </div>
               <div className="card-glass">
                 <Mail size={24} className="text-solar-orange mb-3" />
                 <h3 className="text-white font-semibold mb-1">Email Us</h3>
-                <a href="mailto:info@sunrisesolar.in" className="text-gray-400 hover:text-solar-orange transition-colors">info@sunrisesolar.in</a>
+                <a href="mailto:info@sunrisesolar.in" className="text-gray-400 hover:text-solar-orange transition-colors text-sm sm:text-base break-all">info@sunrisesolar.in</a>
               </div>
               <div className="card-glass">
                 <MapPin size={24} className="text-solar-orange mb-3" />
@@ -52,11 +52,11 @@ const ContactUs = () => {
                 <p className="text-gray-400 text-sm">Raipur, Chhattisgarh, India</p>
               </div>
               <div className="card-glass">
-                <span className="text-green-500 mb-3"><WhatsAppIcon size={24} /></span>
+                <span className="text-green-500 mb-3 inline-block"><WhatsAppIcon size={24} /></span>
                 <h3 className="text-white font-semibold mb-1">WhatsApp</h3>
                 <a href="https://wa.me/917880060606" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300 text-sm">Chat on WhatsApp</a>
               </div>
-              <div className="card-glass">
+              <div className="card-glass sm:col-span-2 lg:col-span-1">
                 <Clock size={24} className="text-solar-orange mb-3" />
                 <h3 className="text-white font-semibold mb-1">Working Hours</h3>
                 <p className="text-gray-400 text-sm">Mon - Sat: 9:00 AM - 7:00 PM</p>
@@ -67,7 +67,7 @@ const ContactUs = () => {
             {/* Form */}
             <div className="lg:col-span-2">
               <div className="card-glass">
-                <h2 className="text-2xl font-bold text-white mb-6">Book Free Site Survey</h2>
+                <h2 className="text-xl sm:text-2xl font-bold text-white mb-6">Book Free Site Survey</h2>
                 {submitted ? (
                   <div className="text-center py-12">
                     <CheckCircle size={64} className="text-green-500 mx-auto mb-4" />
@@ -75,28 +75,28 @@ const ContactUs = () => {
                     <p className="text-gray-400">We have received your request. Our team will contact you shortly.</p>
                   </div>
                 ) : (
-                  <form onSubmit={handleSubmit} className="space-y-6">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
                       <div>
                         <label className="block text-sm font-medium text-gray-300 mb-2">Full Name *</label>
                         <input required type="text" value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})}
-                          className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-solar-orange focus:outline-none transition-colors" placeholder="Enter your name" />
+                          className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-solar-orange focus:outline-none transition-colors text-base" placeholder="Enter your name" />
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-gray-300 mb-2">Phone Number *</label>
                         <input required type="tel" value={formData.phone} onChange={(e) => setFormData({...formData, phone: e.target.value})}
-                          className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-solar-orange focus:outline-none transition-colors" placeholder="+91 98765 43210" />
+                          className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-solar-orange focus:outline-none transition-colors text-base" placeholder="+91 98765 43210" />
                       </div>
                     </div>
                     <div>
                       <label className="block text-sm font-medium text-gray-300 mb-2">Email Address</label>
                       <input type="email" value={formData.email} onChange={(e) => setFormData({...formData, email: e.target.value})}
-                        className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-solar-orange focus:outline-none transition-colors" placeholder="you@example.com" />
+                        className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-solar-orange focus:outline-none transition-colors text-base" placeholder="you@example.com" />
                     </div>
                     <div>
                       <label className="block text-sm font-medium text-gray-300 mb-2">Installation Type</label>
                       <select value={formData.type} onChange={(e) => setFormData({...formData, type: e.target.value})}
-                        className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white focus:border-solar-orange focus:outline-none transition-colors">
+                        className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white focus:border-solar-orange focus:outline-none transition-colors text-base">
                         <option value="residential">Residential</option>
                         <option value="commercial">Commercial</option>
                         <option value="industrial">Industrial</option>
@@ -106,9 +106,9 @@ const ContactUs = () => {
                     <div>
                       <label className="block text-sm font-medium text-gray-300 mb-2">Message</label>
                       <textarea rows={4} value={formData.message} onChange={(e) => setFormData({...formData, message: e.target.value})}
-                        className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-solar-orange focus:outline-none transition-colors" placeholder="Tell us about your requirements..." />
+                        className="w-full bg-navy-700 border border-navy-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-solar-orange focus:outline-none transition-colors text-base" placeholder="Tell us about your requirements..." />
                     </div>
-                    <button type="submit" className="btn-primary w-full justify-center text-lg">
+                    <button type="submit" className="btn-primary w-full justify-center">
                       <Send size={20} /> Submit Request
                     </button>
                   </form>
@@ -120,8 +120,8 @@ const ContactUs = () => {
       </section>
 
       {/* Map Placeholder */}
-      <section className="h-96 bg-navy-800 relative">
-        <div className="absolute inset-0 flex items-center justify-center">
+      <section className="h-64 sm:h-96 bg-navy-800 relative">
+        <div className="absolute inset-0 flex items-center justify-center px-4">
           <div className="text-center">
             <MapPin size={48} className="text-solar-orange mx-auto mb-4" />
             <p className="text-white font-semibold text-lg">SunRise Solar Office</p>

@@ -68,15 +68,15 @@ const Projects = () => {
   ];
 
   return (
-    <div className="pt-20">
+    <div className="pt-16 sm:pt-20">
       {/* Hero */}
-      <section className="py-20 bg-navy-800">
+      <section className="page-hero bg-navy-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="section-title">Our Projects</p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 sm:mb-6">
             Trusted by <span className="text-solar-orange">Homes & Businesses</span>
           </h1>
-          <p className="text-gray-400 max-w-3xl mx-auto text-lg">
+          <p className="text-gray-400 max-w-3xl mx-auto text-base sm:text-lg">
             Browse our portfolio of successful solar installations across Raipur and Chhattisgarh. 
             Each project reflects our commitment to quality and customer satisfaction.
           </p>
@@ -84,13 +84,13 @@ const Projects = () => {
       </section>
 
       {/* Stats */}
-      <section className="py-12 bg-navy-900 border-b border-navy-700">
+      <section className="py-8 sm:py-12 bg-navy-900 border-b border-navy-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="text-3xl font-bold text-solar-orange mb-1">{stat.value}</div>
-                <div className="text-gray-400 text-sm">{stat.label}</div>
+                <div className="text-2xl sm:text-3xl font-bold text-solar-orange mb-1">{stat.value}</div>
+                <div className="text-gray-400 text-xs sm:text-sm">{stat.label}</div>
               </div>
             ))}
           </div>
@@ -98,35 +98,35 @@ const Projects = () => {
       </section>
 
       {/* Projects Grid */}
-      <section className="py-20 bg-navy-900">
+      <section className="page-section bg-navy-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {projects.map((project, index) => (
-              <div key={index} className="card-glass overflow-hidden group">
+              <div key={index} className="card-glass overflow-hidden group !p-0">
                 <div className="relative overflow-hidden">
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-48 sm:h-52 object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                   <div className="absolute top-4 right-4 bg-solar-orange text-navy-900 text-xs font-bold px-3 py-1 rounded-full">
                     {project.type}
                   </div>
                 </div>
-                <div className="p-6">
-                  <h3 className="text-white font-semibold text-lg mb-2">{project.title}</h3>
+                <div className="p-4 sm:p-6">
+                  <h3 className="text-white font-semibold text-base sm:text-lg mb-2">{project.title}</h3>
                   <p className="text-gray-400 text-sm mb-4">{project.description}</p>
-                  <div className="flex flex-wrap items-center gap-4 text-sm text-gray-400 mb-4">
+                  <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs sm:text-sm text-gray-400 mb-4">
                     <span className="flex items-center gap-1">
-                      <MapPin size={14} className="text-solar-orange" />
+                      <MapPin size={14} className="text-solar-orange flex-shrink-0" />
                       {project.location}
                     </span>
                     <span className="flex items-center gap-1">
-                      <Zap size={14} className="text-solar-orange" />
+                      <Zap size={14} className="text-solar-orange flex-shrink-0" />
                       {project.capacity}
                     </span>
                     <span className="flex items-center gap-1">
-                      <Calendar size={14} className="text-solar-orange" />
+                      <Calendar size={14} className="text-solar-orange flex-shrink-0" />
                       {project.year}
                     </span>
                   </div>
@@ -144,15 +144,15 @@ const Projects = () => {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-navy-800">
+      <section className="page-section bg-navy-800">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-white mb-4">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
             Want Your Project Here?
           </h2>
-          <p className="text-gray-400 mb-8">
+          <p className="text-gray-400 mb-6 sm:mb-8 text-sm sm:text-base">
             Join our growing list of satisfied customers. Get a free site survey and start your solar journey today.
           </p>
-          <Link to="/contact" className="btn-primary text-lg px-8 py-4">
+          <Link to="/contact" className="btn-primary text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4">
             Start Your Project
           </Link>
         </div>

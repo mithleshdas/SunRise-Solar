@@ -70,15 +70,15 @@ const ServicesPage = () => {
   ];
 
   return (
-    <div className="pt-20">
+    <div className="pt-16 sm:pt-20">
       {/* Hero */}
-      <section className="py-20 bg-navy-800">
+      <section className="page-hero bg-navy-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="section-title">Our Services</p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 sm:mb-6">
             Complete <span className="text-solar-orange">Solar Solutions</span> Under One Roof
           </h1>
-          <p className="text-gray-400 max-w-3xl mx-auto text-lg">
+          <p className="text-gray-400 max-w-3xl mx-auto text-base sm:text-lg">
             From residential rooftops to large commercial installations, we provide end-to-end solar EPC services 
             with quality equipment, expert installation, and lifetime support.
           </p>
@@ -86,26 +86,26 @@ const ServicesPage = () => {
       </section>
 
       {/* Main Services */}
-      <section className="py-20 bg-navy-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+      <section className="page-section bg-navy-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-16 md:space-y-20">
           {mainServices.map((service, index) => (
             <div
               key={index}
-              className={`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${
+              className={`grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center ${
                 index % 2 === 1 ? 'lg:flex-row-reverse' : ''
               }`}
             >
               <div className={index % 2 === 1 ? 'lg:order-2' : ''}>
-                <div className="p-4 bg-solar-orange/10 rounded-xl w-fit text-solar-orange mb-4">
+                <div className="p-3 sm:p-4 bg-solar-orange/10 rounded-xl w-fit text-solar-orange mb-4">
                   {service.icon}
                 </div>
-                <p className="text-solar-orange font-semibold mb-2">{service.subtitle}</p>
-                <h2 className="text-3xl font-bold text-white mb-4">{service.title}</h2>
-                <p className="text-gray-400 mb-6 leading-relaxed">{service.description}</p>
+                <p className="text-solar-orange font-semibold mb-2 text-sm sm:text-base">{service.subtitle}</p>
+                <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">{service.title}</h2>
+                <p className="text-gray-400 mb-6 leading-relaxed text-sm sm:text-base">{service.description}</p>
                 <ul className="space-y-3 mb-8">
                   {service.features.map((feature, i) => (
-                    <li key={i} className="flex items-center gap-3 text-gray-300">
-                      <CheckCircle size={18} className="text-solar-orange flex-shrink-0" />
+                    <li key={i} className="flex items-start sm:items-center gap-3 text-gray-300 text-sm sm:text-base">
+                      <CheckCircle size={18} className="text-solar-orange flex-shrink-0 mt-0.5 sm:mt-0" />
                       {feature}
                     </li>
                   ))}
@@ -118,7 +118,7 @@ const ServicesPage = () => {
                 <img
                   src={service.image}
                   alt={service.title}
-                  className="rounded-2xl shadow-2xl w-full h-80 object-cover"
+                  className="rounded-2xl shadow-2xl w-full h-56 sm:h-80 object-cover"
                 />
               </div>
             </div>
@@ -127,13 +127,13 @@ const ServicesPage = () => {
       </section>
 
       {/* Additional Services */}
-      <section className="py-20 bg-navy-800">
+      <section className="page-section bg-navy-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+          <div className="text-center mb-10 sm:mb-16">
             <p className="section-title">More Services</p>
             <h2 className="section-heading">Everything You Need for Solar Success</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
             {additionalServices.map((service, index) => (
               <div key={index} className="card-glass text-center hover:border-solar-orange/50 transition-all">
                 <div className="flex justify-center mb-4">
@@ -150,16 +150,16 @@ const ServicesPage = () => {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-navy-900">
+      <section className="page-section bg-navy-900">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-white mb-4">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
             Not Sure Which Service You Need?
           </h2>
-          <p className="text-gray-400 mb-8">
+          <p className="text-gray-400 mb-6 sm:mb-8 text-sm sm:text-base">
             Schedule a free consultation with our solar experts. We will assess your property and energy bills 
             to recommend the perfect solution for you.
           </p>
-          <Link to="/contact" className="btn-primary text-lg px-8 py-4">
+          <Link to="/contact" className="btn-primary text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4">
             Book Free Consultation
           </Link>
         </div>

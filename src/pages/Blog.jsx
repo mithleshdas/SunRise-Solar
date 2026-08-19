@@ -61,37 +61,37 @@ const Blog = () => {
   ];
 
   return (
-    <div className="pt-20">
-      <section className="py-20 bg-navy-800">
+    <div className="pt-16 sm:pt-20">
+      <section className="page-hero bg-navy-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="section-title">Our Blog</p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 sm:mb-6">
             Solar Insights & <span className="text-solar-orange">Expert Tips</span>
           </h1>
-          <p className="text-gray-400 max-w-3xl mx-auto text-lg">
+          <p className="text-gray-400 max-w-3xl mx-auto text-base sm:text-lg">
             Stay updated with the latest in solar technology, government policies, maintenance tips, and success stories.
           </p>
         </div>
       </section>
 
-      <section className="py-20 bg-navy-900">
+      <section className="page-section bg-navy-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {posts.map((post, i) => (
-              <article key={i} className="card-glass overflow-hidden group flex flex-col">
+              <article key={i} className="card-glass overflow-hidden group flex flex-col !p-0">
                 <div className="relative overflow-hidden">
-                  <img src={post.image} alt={post.title} className="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-300" />
+                  <img src={post.image} alt={post.title} className="w-full h-48 sm:h-52 object-cover group-hover:scale-105 transition-transform duration-300" />
                   <span className="absolute top-4 left-4 bg-solar-orange text-navy-900 text-xs font-bold px-3 py-1 rounded-full">
                     {post.category}
                   </span>
                 </div>
-                <div className="p-6 flex-1 flex flex-col">
-                  <div className="flex items-center gap-4 text-xs text-gray-500 mb-3">
+                <div className="p-4 sm:p-6 flex-1 flex flex-col">
+                  <div className="flex flex-wrap items-center gap-2 sm:gap-4 text-xs text-gray-500 mb-3">
                     <span className="flex items-center gap-1"><User size={12} /> {post.author}</span>
                     <span className="flex items-center gap-1"><Calendar size={12} /> {post.date}</span>
                     <span className="flex items-center gap-1"><Clock size={12} /> {post.readTime}</span>
                   </div>
-                  <h3 className="text-white font-semibold text-lg mb-2 group-hover:text-solar-orange transition-colors">{post.title}</h3>
+                  <h3 className="text-white font-semibold text-base sm:text-lg mb-2 group-hover:text-solar-orange transition-colors">{post.title}</h3>
                   <p className="text-gray-400 text-sm mb-4 flex-1">{post.excerpt}</p>
                   <Link to="/blog" className="inline-flex items-center gap-2 text-solar-orange font-semibold text-sm hover:gap-3 transition-all">
                     Read More <ArrowRight size={16} />

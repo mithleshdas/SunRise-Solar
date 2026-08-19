@@ -2,8 +2,8 @@ import React from 'react';
 
 const Logo = ({ className = "", showTagline = true }) => {
   return (
-    <div className={`flex items-center gap-3 ${className}`}>
-      <div className="relative w-12 h-12 flex-shrink-0">
+    <div className={`flex items-center gap-2 sm:gap-3 ${className}`}>
+      <div className="relative w-9 h-9 sm:w-12 sm:h-12 flex-shrink-0">
         <svg viewBox="0 0 100 100" className="w-full h-full">
           {/* Globe base */}
           <ellipse cx="50" cy="65" rx="35" ry="20" fill="#3B82F6" opacity="0.9" />
@@ -37,12 +37,12 @@ const Logo = ({ className = "", showTagline = true }) => {
           </defs>
         </svg>
       </div>
-      <div className="flex flex-col">
-        <span className="text-xl font-bold text-white leading-tight">
+      <div className="flex flex-col min-w-0">
+        <span className="text-base sm:text-xl font-bold text-white leading-tight">
           <span className="text-solar-orange">Sun</span>Rise <span className="text-white">Solar</span>
         </span>
         {showTagline && (
-          <span className="text-[10px] tracking-[0.2em] text-gray-400 uppercase font-medium">
+          <span className="hidden sm:block text-[10px] tracking-[0.2em] text-gray-400 uppercase font-medium truncate">
             Powering A Brighter Tomorrow
           </span>
         )}
